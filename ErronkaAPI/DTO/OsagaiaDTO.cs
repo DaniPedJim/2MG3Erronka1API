@@ -2,7 +2,7 @@
 using System.Text.Json.Serialization;
 namespace ErronkaAPI.DTO
 {
-    public class IngredienteaDTO
+    public class OsagaiaDTO
     {
         [JsonPropertyName("id")]
         public int Id { get; set; }

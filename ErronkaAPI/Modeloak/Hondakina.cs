@@ -7,6 +7,6 @@
         public virtual string Arrazoia { get; set; }
         public virtual DateOnly Data { get; set; }
 
-        public virtual Ingredientea Ingredientea { get; set; }
+        public virtual Osagaia Osagaia { get; set; }
     }
 }

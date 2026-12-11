@@ -36,7 +36,7 @@ namespace ErronkaAPI.DTO
         {
             Id = d.Id
         };
-        public static IngredienteaDTO? IngredienteaDTOra(Ingredientea i) => (i == null) ? null : new IngredienteaDTO
+        public static OsagaiaDTO? OsagaiakDTOra(Osagaia i) => (i == null) ? null : new OsagaiaDTO
         {
             Id = i.Id,
             Izena = i.Izena,
@@ -44,7 +44,7 @@ namespace ErronkaAPI.DTO
             Neurri_unitatea = i.Neurri_unitatea,
             Stock_min = i.Stock_min,
         };
-        public static Ingredientea IngredienteaModelora(IngredienteaDTO d) => new Ingredientea
+        public static Osagaia OsagaiakModelora(OsagaiaDTO d) => new Osagaia
         {
             Id = d.Id,
             Izena = d.Izena,

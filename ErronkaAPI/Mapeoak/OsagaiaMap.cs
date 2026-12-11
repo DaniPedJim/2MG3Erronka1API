@@ -2,11 +2,11 @@
 using FluentNHibernate.Mapping;
 namespace ErronkaAPI.Mapeoak
 {
-    public class IngredienteaMap : ClassMap<Ingredientea>
+    public class OsagaiaMap : ClassMap<Osagaia>
     {
-        public IngredienteaMap()
+        public OsagaiaMap()
         {
-            Table("ingredienteak");
+            Table("Osagaiak");
             Id(x => x.Id).Column("id").GeneratedBy.Identity();
             Map(x => x.Izena).Column("izena").Length(100).Not.Nullable();
             Map(x => x.Stock_kop).Column("stock_kop").Not.Nullable();
