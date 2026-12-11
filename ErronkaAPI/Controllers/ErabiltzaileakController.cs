@@ -18,7 +18,8 @@ namespace ErronkaAPI.Controllers
             {
                 return Error(400, "BAD_REQUEST", "Pasahitza ez da existitzen");
             }
-            return Created(Bihurketak.ErabiltzaileaDTOra(era), 200);
+
+            return Success(Bihurketak.ErabiltzaileaDTOra(era), 200);
         }
     }
 }
