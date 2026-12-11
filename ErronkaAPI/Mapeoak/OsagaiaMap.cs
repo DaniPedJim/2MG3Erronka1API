@@ -12,6 +12,7 @@ namespace ErronkaAPI.Mapeoak
             Map(x => x.Stock_kop).Column("stock_kop").Not.Nullable();
             Map(x => x.Neurri_unitatea).Column("neurri_unitatea").Length(20).Not.Nullable();
             Map(x => x.Stock_min).Column("stock_min").Not.Nullable();
+            HasMany(x => x.Hondakina).KeyColumn("osagaia_id").Inverse().Cascade.AllDeleteOrphan();
 
         }
     }

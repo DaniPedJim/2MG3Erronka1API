@@ -54,5 +54,21 @@ namespace ErronkaAPI.DTO
 
 
         };
+        public static HondakinaDTO? HondakinaDTOra(Hondakina h) => (h == null) ? null : new HondakinaDTO
+        {
+            Id =h.Id,
+            Kantitatea = h.Kantitatea,
+            Arrazoia = h.Arrazoia,
+            Data = h.Data,
+            OsagaiaId = h.Osagaia.Id,
+            OsagaiaIzena = h.Osagaia.Izena
+        };
+        public static Hondakina HondakinaModeloa(HondakinaDTO d) => new Hondakina
+        {
+            Id = d.Id,
+            Kantitatea = d.Kantitatea,
+            Arrazoia = d.Arrazoia,
+            Data = d.Data
+        };
     }
 }
