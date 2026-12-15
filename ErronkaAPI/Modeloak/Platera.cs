@@ -9,7 +9,7 @@
         public virtual string Kategoria { get; set; }
         public virtual bool Aktiboa { get; set; }
 
-        public virtual IList<Komanda> Komanda { get; set; } = new List<Komanda>();
-        public virtual IList<Osagaia> Osagaiak { get; set; } = new List<Osagaia>();
+        public virtual IList<KomandaPlatera> KomandaPlaterak { get; set; } = new List<KomandaPlatera>();
+        public virtual IList<PlateraOsagaia> PlateraOsagaiak { get; set; } = new List<PlateraOsagaia>();
     }
 }
