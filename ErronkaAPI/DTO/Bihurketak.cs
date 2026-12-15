@@ -35,6 +35,12 @@ namespace ErronkaAPI.DTO
         {
             Id = d.Id
         };
+        public static MahaiaDTO MahaiaDTOra(Mahaia m) => new MahaiaDTO
+        {
+            Id = m.Id,
+            Kapazitate_max = m.Kapazitate_max,
+            Egoera = m.Egoera
+        };
         public static OsagaiaDTO? OsagaiakDTOra(Osagaia i) => (i == null) ? null : new OsagaiaDTO
         {
             Id = i.Id,
