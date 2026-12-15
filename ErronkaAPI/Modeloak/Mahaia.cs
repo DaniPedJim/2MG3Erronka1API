@@ -4,7 +4,7 @@
     {
         public virtual int Id { get; set; }
         public virtual int Kapazitate_max { get; set; }
-        public virtual bool Egoera { get; set; }
+        public virtual string Egoera { get; set; } = "libre";
 
         public virtual IList<Erreserba> Erreserba { get; set; } = new List<Erreserba>();
         public virtual void ErreserbaGehitu(Erreserba e)
