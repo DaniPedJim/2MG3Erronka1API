@@ -22,11 +22,6 @@ namespace ErronkaAPI.Controllers
 
             return Success(Bihurketak.ErabiltzaileaDTOra(era), 200);
         }
-        [HttpGet]
-        public IActionResult ErabiltzaileGuztiakAtera()
-        {
-            var erabiltzaileak = _repo.GuztiakLortu().Select(Bihurketak.ErabiltzaileaDTOra).ToList();
-            return SuccessList(erabiltzaileak, 200);
-        }
+        
     }
 }
