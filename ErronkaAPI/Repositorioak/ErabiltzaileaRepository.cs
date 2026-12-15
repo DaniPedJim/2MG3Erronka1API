@@ -7,11 +7,19 @@ namespace ErronkaAPI.Repositorioak
 {
     public class ErabiltzaileaRepository
     {
-        public Erabiltzailea Lortu(int pass)
+        public Erabiltzailea Lortu(string pass)
         {
             using (var session = NHibernateHelper.OpenSession())
             {
-                return session.Query<Erabiltzailea>().Fetch(e => e.Komanda).FirstOrDefault(e => e.Pasahitza == pass);
+                return session.Query<Erabiltzailea>().Fetch(e => e.Komanda).FirstOrDefault(e => e.Pasahitza.Equals(pass));
+            }
+        }
+
+        public IList<Erabiltzailea> GuztiakLortu()
+        {
+            using (var session = NHibernateHelper.OpenSession())
+            {
+                return session.Query<Erabiltzailea>().ToList();
             }
         }
     }

@@ -11,7 +11,7 @@ namespace ErronkaAPI.Mapeoak
             Id(x => x.Id).Column("id").GeneratedBy.Identity();
 
             Map(x => x.Izena).Column("izena").Length(50).Not.Nullable();
-            Map(x => x.Pasahitza).Column("pasahitza").Not.Nullable();
+            Map(x => x.Pasahitza).Column("pasahitza").Length(50).Not.Nullable();
             Map(x => x.Rol).Column("rol").Length(50).Not.Nullable();
 
             HasMany(x => x.Komanda).KeyColumn("erabiltzailea_id").Inverse().Cascade.AllDeleteOrphan().ExtraLazyLoad();

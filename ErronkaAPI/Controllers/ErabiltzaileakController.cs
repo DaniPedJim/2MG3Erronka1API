@@ -13,13 +13,20 @@ namespace ErronkaAPI.Controllers
         [HttpPost]
         public IActionResult Login([FromBody] ErabiltzaileaDTO dto)
         {
-            var era = _repo.Lortu(dto.Pasahitza);
+            string pass = BCrypt.Net.BCrypt.HashPassword(dto.Pasahitza.ToString());
+            var era = _repo.Lortu(pass);
             if (Bihurketak.ErabiltzaileaDTOra(era) == null)
             {
                 return Error(400, "BAD_REQUEST", "Pasahitza ez da existitzen");
             }
 
             return Success(Bihurketak.ErabiltzaileaDTOra(era), 200);
+        }
+        [HttpGet]
+        public IActionResult ErabiltzaileGuztiakAtera()
+        {
+            var erabiltzaileak = _repo.GuztiakLortu().Select(Bihurketak.ErabiltzaileaDTOra).ToList();
+            return SuccessList(erabiltzaileak, 200);
         }
     }
 }
