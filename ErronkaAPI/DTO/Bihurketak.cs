@@ -8,8 +8,7 @@ namespace ErronkaAPI.DTO
         {
             Id = e.Id,
             Izena = e.Izena,
-            Rol = e.Rol,
-            Komandak = e.Komanda.Select(x => KomandaDTOra(x)).ToList()
+            Rol = e.Rol
         };
         public static KomandaDTO KomandaDTOra(Komanda k) => new KomandaDTO
         {

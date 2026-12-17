@@ -13,7 +13,7 @@ namespace ErronkaAPI.DTO
         public string? Izena { get; set; }
 
         [JsonPropertyName("pasahitza")]
-        public string Pasahitza { get; set; }
+        public string? Pasahitza { get; set; }
 
         [JsonPropertyName("rol")]
         [StringLength(50)]
