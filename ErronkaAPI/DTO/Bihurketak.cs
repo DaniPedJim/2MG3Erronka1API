@@ -12,7 +12,11 @@ namespace ErronkaAPI.DTO
         };
         public static KomandaDTO KomandaDTOra(Komanda k) => new KomandaDTO
         {
-            Id = k.Id
+            Id = k.Id,
+            Bezero_kop = k.Bezero_kop,
+            MahaiaId = k.Mahaia.Id, 
+            ErabiltzaileaId = k.Erabiltzailea.Id,
+            Egoera = k.Egoera
         };
 
         public static Erabiltzailea ErabiltzaileaModelora(ErabiltzaileaDTO d)
